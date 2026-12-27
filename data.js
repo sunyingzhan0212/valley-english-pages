@@ -7,11 +7,11 @@ window.NOTEBOOK = {
   {word:"buff",cn:"增益、强化效果",question:"增益、强化效果",phonetic:"/bʌf/",split:"BUFF",tip:"u 是短音 /ʌ/，两个 f 只发一个音。红蓝 buff 早就熟悉了。",example:"Get the blue buff.",translation:"拿蓝 buff。",art:"buff",color:"#9768df",status:"原本熟悉",date:"12月26日"},
   {word:"minion",cn:"小兵",question:"小兵",phonetic:"/ˈmɪn.jən/",split:"MIN · yən",tip:"前半重读 min，后半轻轻带过 yən；不是把 i-o-n 逐字念。",example:"Attack the minion.",translation:"攻击小兵。",art:"minion",color:"#e0a43b",status:"发音再练",date:"12月26日"},
   {word:"ability",cn:"技能、能力",question:"技能、能力",phonetic:"/əˈbɪl.ə.ti/",split:"ə · BIL · ə · ti",tip:"开头轻读，重音在 BIL。游戏里是技能，日常是能力。",example:"Use your ability.",translation:"使用你的技能。",art:"ability",color:"#f28956",status:"重点复习",date:"12月26日"},
-  {word:"turret",cn:"防御塔（英雄联盟）",question:"防御塔",phonetic:"/ˈtɝː.ət/",split:"TUR · ət",tip:"tur 重读，后半段轻读。拼写 T-U-R-R-E-T，末尾 E、T 顺序别反。",example:"Defend the turret.",translation:"保护防御塔。",art:"turret",color:"#82a9d8",status:"新词 · 待抽查",date:"12月27日"},
-  {word:"ultimate",cn:"大招；最终的、最重要的",question:"大招",phonetic:"/ˈʌl.tə.mət/",split:"UL · tə · mət",tip:"拼写可拆成 ULTI + MATE。注意 MATE 在这个词中弱读 /mət/，不是单独的 mate 读音。",example:"My ultimate is ready.",translation:"我的大招好了。",art:"ultimate",color:"#f3cb6f",status:"拼写重点复习",date:"12月27日"}
+  {word:"turret",cn:"防御塔（英雄联盟）",question:"防御塔",phonetic:"/ˈtɝː.ət/",split:"TUR · ət",tip:"tur 重读，后半段轻读。拼写 T-U-R-R-E-T，末尾 E、T 顺序别反。",example:"Defend the turret.",translation:"保护防御塔。",art:"turret",color:"#82a9d8",status:"已拼对 · 待复习",date:"12月27日"},
+  {word:"ultimate",cn:"大招；最终的、最重要的",question:"大招",phonetic:"/ˈʌl.tə.mət/",split:"UL · tə · mət",tip:"拼写可拆成 ULTI + MATE。注意 MATE 在这个词中弱读 /mət/，不是单独的 mate 读音。",example:"My ultimate is ready.",translation:"我的大招好了。",art:"ultimate",color:"#f3cb6f",status:"已独立拼对 · 待复习",date:"12月27日"}
  ],
  history:[
-  {date:"2026-12-27",title:"今天的复习",detail:"champion、cooldown 意思和拼写独立答对；minion 起初需提示，后续正确拼写，发音仍要练；ability 首次回忆不准，提示后跟读、拼写正确。新学 turret（防御塔），纠正 E、T 的顺序后拼对；ultimate（大招），拼写可拆 ULTI + MATE，后来已完整独立拼对，下次继续复习。"},
+  {date:"2026-12-27",title:"今天的复习",detail:"champion、cooldown 意思和拼写独立答对；minion 起初需提示，后续正确拼写，发音仍要练；ability 首次回忆不准，提示后跟读、拼写正确。新学 turret（防御塔），纠正 E、T 的顺序后拼对；ultimate（大招），拼写可拆 ULTI + MATE，后来已完整独立拼对，并正确复述 turret（防御塔）和 minion（小兵）；下次重点复习 ability 和两个新词。"},
   {date:"2026-12-26",title:"两词新学",detail:"新学 minion、ability。minion 拼写及跟读练习；ability 小测首次忘记，提示后拼对。复习 champion 和 cooldown，均答对。"},
   {date:"2026-12-25",title:"第一次学习",detail:"学习 champion、cooldown，复习 beautiful；前两词通过当晚抽查。"}
  ],

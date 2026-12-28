@@ -1,0 +1,5 @@
+const CACHE='valley-grade1-sync-shell-v1';
+const PAGE=new URL('grade1-sync.html',self.location.href).href;
+self.addEventListener('install',e=>{e.waitUntil((async()=>{const c=await caches.open(CACHE);const r=await fetch(PAGE,{cache:'reload'});if(!r.ok)throw Error('offline');await c.put(PAGE,r);await self.skipWaiting()})())});
+self.addEventListener('activate',e=>{e.waitUntil(self.clients.claim())});
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||e.request.mode!=='navigate'||u.origin!==self.location.origin||u.pathname!==new URL(PAGE).pathname)return;e.respondWith((async()=>{const c=await caches.open(CACHE),fallback=await c.match(PAGE);const network=fetch(e.request).then(async r=>{if(r.ok){await c.put(PAGE,r.clone());return r}if(fallback)return fallback;return r});if(!fallback)return network;let timer;try{return await Promise.race([network,new Promise(resolve=>{timer=setTimeout(()=>resolve(fallback),4000)})])}catch{return fallback}finally{clearTimeout(timer)}})());});

@@ -82,7 +82,7 @@ window.NOTEBOOK = {
       "translation": "使用你的技能。",
       "art": "ability",
       "color": "#f28956",
-      "status": "重点复习",
+      "status": "重点复习 · 需提示",
       "date": "12月26日"
     },
     {
@@ -96,7 +96,7 @@ window.NOTEBOOK = {
       "translation": "保护防御塔。",
       "art": "turret",
       "color": "#82a9d8",
-      "status": "已拼对 · 待复习",
+      "status": "纠正后拼对 · 重点复习",
       "date": "12月27日"
     },
     {
@@ -128,7 +128,7 @@ window.NOTEBOOK = {
       "translation": "攻击防御塔。",
       "art": "attack",
       "color": "#f0ab67",
-      "status": "已回忆词义 · 拼写待抽查",
+      "status": "词义答对 · 提示后拼对",
       "date": "12月28日"
     },
     {
@@ -146,7 +146,7 @@ window.NOTEBOOK = {
       "translation": "造成伤害。",
       "art": "damage",
       "color": "#f18c85",
-      "status": "已回忆词义 · 拼写待抽查",
+      "status": "词义与拼写独立答对",
       "date": "12月28日"
     },
     {
@@ -164,7 +164,7 @@ window.NOTEBOOK = {
       "translation": "保护防御塔。",
       "art": "defend",
       "color": "#78b9df",
-      "status": "分块拼对 · 待独立抽查",
+      "status": "提示后拼对 · 待独立复习",
       "date": "12月29日"
     },
     {
@@ -182,7 +182,7 @@ window.NOTEBOOK = {
       "translation": "获得一个护盾。",
       "art": "shield",
       "color": "#6fd2bc",
-      "status": "纠正后拼对 · 重点复习",
+      "status": "I/E 仍易混 · 重点复习",
       "date": "12月29日"
     }
   ],
@@ -190,7 +190,7 @@ window.NOTEBOOK = {
     {
       "date": "2026-12-29",
       "title": "防守与护盾",
-      "detail": "复习 damage（伤害）、attack（攻击），均独立答出英文，今日未再次逐字拼写。新学 defend（防守、保护），按 DE + FEND 分块拼对。新学 shield（护盾、盾牌），首次把 I、E 顺序弄反，纠正后按 SHIE + LD 复述正确：S-H-I-E-L-D。下次独立抽查这两个新词，兼顾 damage 的拼写。"
+      "detail": "复习 damage（伤害）、attack（攻击），均独立答出英文，今日未再次逐字拼写。新学 defend（防守、保护），按 DE + FEND 分块拼对。新学 shield（护盾、盾牌），首次把 I、E 顺序弄反，纠正后按 SHIE + LD 复述正确：S-H-I-E-L-D。下次独立抽查这两个新词，兼顾 damage 的拼写。 晚间抽查：shield 词义答出，首次拼错 I、E 顺序，提示后完整拼对；defend 经开头提示后说出并拼写正确；damage 词义、拼写独立正确；attack 词义正确，提示开头后完整拼对；ability 首次回忆不完整，提示后跟读；turret 首次与 ultimate 混淆，经讲解 TUR + RET 后拼对，手写时漏 U 并混淆结尾 T/D。下次优先复习 ability、shield、turret，复习只从已学名单出题。"
     },
     {
       "date": "2026-12-28",

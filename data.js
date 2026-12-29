@@ -1,22 +1,242 @@
 window.NOTEBOOK = {
- updated:"2026-12-28",
- words:[
-  {word:"champion",cn:"英雄（英雄联盟）；冠军",question:"英雄（英雄联盟）",phonetic:"/ˈtʃæmpiən/",split:"CHAM · pi · ən",tip:"ch 发 /tʃ/，结尾轻读。游戏中的可选英雄叫 champion。",example:"Choose a champion.",translation:"选择一个英雄。",art:"champion",color:"#4e92df",status:"已能独立回忆",date:"12月25日"},
-  {word:"cooldown",cn:"冷却时间",question:"冷却时间",phonetic:"/ˈkuːldaʊn/",split:"COOL · DOWN",tip:"cool + down：冷下来。oo 发长音 /uː/，ow 发 /aʊ/。",example:"My ability is on cooldown.",translation:"我的技能正在冷却。",art:"cooldown",color:"#2cb7b4",status:"已能独立回忆",date:"12月25日"},
-  {word:"beautiful",cn:"漂亮的、美丽的",question:"漂亮的、美丽的",phonetic:"/ˈbjuːtɪfəl/",split:"BEAU · ti · fəl",tip:"beau 是 /bjuː/；ful 在这里轻轻念 /fəl/。",example:"What a beautiful view!",translation:"多美的景色！",art:"beautiful",color:"#e083ac",status:"待复习",date:"12月25日"},
-  {word:"buff",cn:"增益、强化效果",question:"增益、强化效果",phonetic:"/bʌf/",split:"BUFF",tip:"u 是短音 /ʌ/，两个 f 只发一个音。红蓝 buff 早就熟悉了。",example:"Get the blue buff.",translation:"拿蓝 buff。",art:"buff",color:"#9768df",status:"原本熟悉",date:"12月26日"},
-  {word:"minion",cn:"小兵",question:"小兵",phonetic:"/ˈmɪn.jən/",split:"MIN · yən",tip:"前半重读 min，后半轻轻带过 yən；不是把 i-o-n 逐字念。",example:"Attack the minion.",translation:"攻击小兵。",art:"minion",color:"#e0a43b",status:"发音再练",date:"12月26日"},
-  {word:"ability",cn:"技能、能力",question:"技能、能力",phonetic:"/əˈbɪl.ə.ti/",split:"ə · BIL · ə · ti",tip:"开头轻读，重音在 BIL。游戏里是技能，日常是能力。",example:"Use your ability.",translation:"使用你的技能。",art:"ability",color:"#f28956",status:"重点复习",date:"12月26日"},
-  {word:"turret",cn:"防御塔（英雄联盟）",question:"防御塔",phonetic:"/ˈtɝː.ət/",split:"TUR · ət",tip:"tur 重读，后半段轻读。拼写 T-U-R-R-E-T，末尾 E、T 顺序别反。",example:"Defend the turret.",translation:"保护防御塔。",art:"turret",color:"#82a9d8",status:"已拼对 · 待复习",date:"12月27日"},
-  {word:"ultimate",cn:"大招；最终的、最重要的",question:"大招",phonetic:"/ˈʌl.tə.mət/",split:"UL · tə · mət",tip:"拼写可拆成 ULTI + MATE。注意 MATE 在这个词中弱读 /mət/，不是单独的 mate 读音。",example:"My ultimate is ready.",translation:"我的大招好了。",art:"ultimate",color:"#f3cb6f",status:"已独立拼对 · 待复习",date:"12月27日"},
-  {"word":"attack","cn":"攻击","question":"攻击","phonetic":"/əˈtæk/","split":"ə · TACK","spelling":["AT","TACK"],"tip":"拼写拆开 AT + TACK；发音第一拍弱读 /ə/，后半重读 /tæk/。两个 t 连在一起。","example":"Attack the turret.","translation":"攻击防御塔。","art":"attack","color":"#f0ab67","status":"已拼对 · 待抽查","date":"12月28日"},
-  {"word":"damage","cn":"伤害；损害","question":"伤害","phonetic":"/ˈdæmɪdʒ/","split":"DAM · ij","spelling":["DAM","AGE"],"tip":"拼写拆成 DAM + AGE；第二个字母是 A。AGE 在 damage 中读 /ɪdʒ/，不是单独 age 的 /eɪdʒ/。","example":"Deal damage.","translation":"造成伤害。","art":"damage","color":"#f18c85","status":"重点复习 · 待抽查","date":"12月28日"}
- ],
- history:[
-  {"date":"2026-12-28","title":"分块记忆：两个新词","detail":"复习 ultimate（大招），独立答对。新学 attack（攻击），首次拼写有误，纠正后独立拼出 A-T-T-A-C-K；新学 damage（伤害），跟读和词义正确，先拼错第二个字母，按 DAM + AGE 分块记忆后练习。下次抽查这两个词，重点练 damage。学习方法：先查旧词，每日两个新词，一个一个教；拼写分块、发音单独练。"},
-  {date:"2026-12-27",title:"今天的复习",detail:"champion、cooldown 意思和拼写独立答对；minion 起初需提示，后续正确拼写，发音仍要练；ability 首次回忆不准，提示后跟读、拼写正确。新学 turret（防御塔），纠正 E、T 的顺序后拼对；ultimate（大招），拼写可拆 ULTI + MATE，后来已完整独立拼对，并正确复述 turret（防御塔）和 minion（小兵）；下次重点复习 ability 和两个新词。"},
-  {date:"2026-12-26",title:"两词新学",detail:"新学 minion、ability。minion 拼写及跟读练习；ability 小测首次忘记，提示后拼对。复习 champion 和 cooldown，均答对。"},
-  {date:"2026-12-25",title:"第一次学习",detail:"学习 champion、cooldown，复习 beautiful；前两词通过当晚抽查。"}
- ],
- ai:[["model","模型"],["prompt","提示词"],["token","词元"],["quota","配额"],["usage","用量"],["reset","重置"]]
+  "updated": "2026-12-29",
+  "words": [
+    {
+      "word": "champion",
+      "cn": "英雄（英雄联盟）；冠军",
+      "question": "英雄（英雄联盟）",
+      "phonetic": "/ˈtʃæmpiən/",
+      "split": "CHAM · pi · ən",
+      "tip": "ch 发 /tʃ/，结尾轻读。游戏中的可选英雄叫 champion。",
+      "example": "Choose a champion.",
+      "translation": "选择一个英雄。",
+      "art": "champion",
+      "color": "#4e92df",
+      "status": "已能独立回忆",
+      "date": "12月25日"
+    },
+    {
+      "word": "cooldown",
+      "cn": "冷却时间",
+      "question": "冷却时间",
+      "phonetic": "/ˈkuːldaʊn/",
+      "split": "COOL · DOWN",
+      "tip": "cool + down：冷下来。oo 发长音 /uː/，ow 发 /aʊ/。",
+      "example": "My ability is on cooldown.",
+      "translation": "我的技能正在冷却。",
+      "art": "cooldown",
+      "color": "#2cb7b4",
+      "status": "已能独立回忆",
+      "date": "12月25日"
+    },
+    {
+      "word": "beautiful",
+      "cn": "漂亮的、美丽的",
+      "question": "漂亮的、美丽的",
+      "phonetic": "/ˈbjuːtɪfəl/",
+      "split": "BEAU · ti · fəl",
+      "tip": "beau 是 /bjuː/；ful 在这里轻轻念 /fəl/。",
+      "example": "What a beautiful view!",
+      "translation": "多美的景色！",
+      "art": "beautiful",
+      "color": "#e083ac",
+      "status": "待复习",
+      "date": "12月25日"
+    },
+    {
+      "word": "buff",
+      "cn": "增益、强化效果",
+      "question": "增益、强化效果",
+      "phonetic": "/bʌf/",
+      "split": "BUFF",
+      "tip": "u 是短音 /ʌ/，两个 f 只发一个音。红蓝 buff 早就熟悉了。",
+      "example": "Get the blue buff.",
+      "translation": "拿蓝 buff。",
+      "art": "buff",
+      "color": "#9768df",
+      "status": "原本熟悉",
+      "date": "12月26日"
+    },
+    {
+      "word": "minion",
+      "cn": "小兵",
+      "question": "小兵",
+      "phonetic": "/ˈmɪn.jən/",
+      "split": "MIN · yən",
+      "tip": "前半重读 min，后半轻轻带过 yən；不是把 i-o-n 逐字念。",
+      "example": "Attack the minion.",
+      "translation": "攻击小兵。",
+      "art": "minion",
+      "color": "#e0a43b",
+      "status": "发音再练",
+      "date": "12月26日"
+    },
+    {
+      "word": "ability",
+      "cn": "技能、能力",
+      "question": "技能、能力",
+      "phonetic": "/əˈbɪl.ə.ti/",
+      "split": "ə · BIL · ə · ti",
+      "tip": "开头轻读，重音在 BIL。游戏里是技能，日常是能力。",
+      "example": "Use your ability.",
+      "translation": "使用你的技能。",
+      "art": "ability",
+      "color": "#f28956",
+      "status": "重点复习",
+      "date": "12月26日"
+    },
+    {
+      "word": "turret",
+      "cn": "防御塔（英雄联盟）",
+      "question": "防御塔",
+      "phonetic": "/ˈtɝː.ət/",
+      "split": "TUR · ət",
+      "tip": "tur 重读，后半段轻读。拼写 T-U-R-R-E-T，末尾 E、T 顺序别反。",
+      "example": "Defend the turret.",
+      "translation": "保护防御塔。",
+      "art": "turret",
+      "color": "#82a9d8",
+      "status": "已拼对 · 待复习",
+      "date": "12月27日"
+    },
+    {
+      "word": "ultimate",
+      "cn": "大招；最终的、最重要的",
+      "question": "大招",
+      "phonetic": "/ˈʌl.tə.mət/",
+      "split": "UL · tə · mət",
+      "tip": "拼写可拆成 ULTI + MATE。注意 MATE 在这个词中弱读 /mət/，不是单独的 mate 读音。",
+      "example": "My ultimate is ready.",
+      "translation": "我的大招好了。",
+      "art": "ultimate",
+      "color": "#f3cb6f",
+      "status": "已独立拼对 · 待复习",
+      "date": "12月27日"
+    },
+    {
+      "word": "attack",
+      "cn": "攻击",
+      "question": "攻击",
+      "phonetic": "/əˈtæk/",
+      "split": "ə · TACK",
+      "spelling": [
+        "AT",
+        "TACK"
+      ],
+      "tip": "拼写拆开 AT + TACK；发音第一拍弱读 /ə/，后半重读 /tæk/。两个 t 连在一起。",
+      "example": "Attack the turret.",
+      "translation": "攻击防御塔。",
+      "art": "attack",
+      "color": "#f0ab67",
+      "status": "已回忆词义 · 拼写待抽查",
+      "date": "12月28日"
+    },
+    {
+      "word": "damage",
+      "cn": "伤害；损害",
+      "question": "伤害",
+      "phonetic": "/ˈdæmɪdʒ/",
+      "split": "DAM · ij",
+      "spelling": [
+        "DAM",
+        "AGE"
+      ],
+      "tip": "拼写拆成 DAM + AGE；第二个字母是 A。AGE 在 damage 中读 /ɪdʒ/，不是单独 age 的 /eɪdʒ/。",
+      "example": "Deal damage.",
+      "translation": "造成伤害。",
+      "art": "damage",
+      "color": "#f18c85",
+      "status": "已回忆词义 · 拼写待抽查",
+      "date": "12月28日"
+    },
+    {
+      "word": "defend",
+      "cn": "防守；保护",
+      "question": "防守、保护",
+      "phonetic": "/dɪˈfɛnd/",
+      "split": "dɪ · FEND",
+      "spelling": [
+        "DE",
+        "FEND"
+      ],
+      "tip": "拼写 DE + FEND，重音在 FEND；e 发 /ɛ/，不是 find 的 /aɪ/。与 attack（攻击）相对。",
+      "example": "Defend the turret.",
+      "translation": "保护防御塔。",
+      "art": "defend",
+      "color": "#78b9df",
+      "status": "分块拼对 · 待独立抽查",
+      "date": "12月29日"
+    },
+    {
+      "word": "shield",
+      "cn": "护盾；盾牌",
+      "question": "护盾",
+      "phonetic": "/ʃiːld/",
+      "split": "SHIELD",
+      "spelling": [
+        "SHIE",
+        "LD"
+      ],
+      "tip": "拼写 SHIE + LD，S-H-I-E-L-D：I 在 E 前。sh 发 /ʃ/，ie 发长音 /iː/。",
+      "example": "Get a shield.",
+      "translation": "获得一个护盾。",
+      "art": "shield",
+      "color": "#6fd2bc",
+      "status": "纠正后拼对 · 重点复习",
+      "date": "12月29日"
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "title": "防守与护盾",
+      "detail": "复习 damage（伤害）、attack（攻击），均独立答出英文，今日未再次逐字拼写。新学 defend（防守、保护），按 DE + FEND 分块拼对。新学 shield（护盾、盾牌），首次把 I、E 顺序弄反，纠正后按 SHIE + LD 复述正确：S-H-I-E-L-D。下次独立抽查这两个新词，兼顾 damage 的拼写。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "分块记忆：两个新词",
+      "detail": "复习 ultimate（大招），独立答对。新学 attack（攻击），首次拼写有误，纠正后独立拼出 A-T-T-A-C-K；新学 damage（伤害），跟读和词义正确，先拼错第二个字母，按 DAM + AGE 分块记忆后练习。下次抽查这两个词，重点练 damage。学习方法：先查旧词，每日两个新词，一个一个教；拼写分块、发音单独练。"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "今天的复习",
+      "detail": "champion、cooldown 意思和拼写独立答对；minion 起初需提示，后续正确拼写，发音仍要练；ability 首次回忆不准，提示后跟读、拼写正确。新学 turret（防御塔），纠正 E、T 的顺序后拼对；ultimate（大招），拼写可拆 ULTI + MATE，后来已完整独立拼对，并正确复述 turret（防御塔）和 minion（小兵）；下次重点复习 ability 和两个新词。"
+    },
+    {
+      "date": "2026-12-26",
+      "title": "两词新学",
+      "detail": "新学 minion、ability。minion 拼写及跟读练习；ability 小测首次忘记，提示后拼对。复习 champion 和 cooldown，均答对。"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "第一次学习",
+      "detail": "学习 champion、cooldown，复习 beautiful；前两词通过当晚抽查。"
+    }
+  ],
+  "ai": [
+    [
+      "model",
+      "模型"
+    ],
+    [
+      "prompt",
+      "提示词"
+    ],
+    [
+      "token",
+      "词元"
+    ],
+    [
+      "quota",
+      "配额"
+    ],
+    [
+      "usage",
+      "用量"
+    ],
+    [
+      "reset",
+      "重置"
+    ]
+  ]
 };

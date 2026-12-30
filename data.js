@@ -184,13 +184,48 @@ window.NOTEBOOK = {
       "color": "#6fd2bc",
       "status": "I/E 仍易混 · 重点复习",
       "date": "12月29日"
+    },
+    {
+      "word": "gank",
+      "cn": "帮抓、突袭抓人",
+      "question": "帮抓、突袭抓人",
+      "phonetic": "/ɡæŋk/",
+      "split": "GANK",
+      "spelling": [
+        "GANK"
+      ],
+      "tip": "G-A-N-K；a 发 /æ/，末尾 -nk 一口气连读。游戏里指去其他路突袭敌方英雄。",
+      "example": "Gank mid.",
+      "translation": "去中路帮抓。",
+      "art": "gank",
+      "color": "#e6a66a",
+      "status": "联盟英语 · 待复习",
+      "date": "12月30日"
+    },
+    {
+      "word": "kite",
+      "cn": "放风筝、走A拉扯",
+      "question": "放风筝、拉扯",
+      "phonetic": "/kaɪt/",
+      "split": "KITE",
+      "spelling": [
+        "KI",
+        "TE"
+      ],
+      "tip": "K-I-T-E；注意 K 后面的 I。i 发 /aɪ/，末尾 e 不发音。边打边走，保持距离。",
+      "example": "Kite the enemy.",
+      "translation": "拉扯敌人，边走边打。",
+      "art": "kite",
+      "color": "#80c1bd",
+      "status": "联盟英语 · 待复习",
+      "date": "12月30日"
     }
   ],
   "history": [
     {
       "date": "2026-12-30",
-      "title": "AI英语：提示词",
-      "detail": "prompt（提示词、指令），/prɑːmpt/，拼写 P-R-O-M-P-T。给 AI 输入的问题、指令或要求都可以叫 prompt。注意 R 后面的 O。"
+      "title": "联盟英语与 AI / 网络英语",
+      "detail": "联盟英语：gank（帮抓、突袭抓人），G-A-N-K；kite（放风筝、拉扯），K-I-T-E。AI / 网络英语：prompt（提示词、指令），P-R-O-M-P-T；primary（主要的、首要的），P-R-I-M-A-R-Y。可以在各自的词卡区听慢速读音、看拼写提示和做拼写练习。"
     },
     {
       "date": "2026-12-29",
@@ -260,6 +295,24 @@ window.NOTEBOOK = {
       "translation": "写一条清楚的提示词。",
       "art": "prompt",
       "color": "#75bfe4",
+      "status": "AI 英语 · 待复习",
+      "date": "12月30日"
+    },
+    {
+      "word": "primary",
+      "cn": "主要的、首要的",
+      "question": "主要的、首要的",
+      "phonetic": "/ˈpraɪ.mer.i/",
+      "split": "PRI · mer · i",
+      "spelling": [
+        "PRI",
+        "MARY"
+      ],
+      "tip": "P-R-I-M-A-R-Y；重音在开头 PRI，读 /praɪ/；末尾 y 读 /i/。primary connection 指主连接。",
+      "example": "Check the primary connection.",
+      "translation": "检查主连接。",
+      "art": "primary",
+      "color": "#9cb8f2",
       "status": "AI 英语 · 待复习",
       "date": "12月30日"
     }

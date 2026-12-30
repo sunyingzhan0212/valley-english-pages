@@ -243,5 +243,25 @@ window.NOTEBOOK = {
       "reset",
       "重置"
     ]
+  ],
+  "aiCards": [
+    {
+      "word": "prompt",
+      "cn": "提示词、指令",
+      "question": "AI 的提示词",
+      "phonetic": "/prɑːmpt/",
+      "split": "PROMPT",
+      "spelling": [
+        "PROM",
+        "PT"
+      ],
+      "tip": "P-R-O-M-P-T，注意 R 后面是 O。不把 pro 单独读成 /proʊ/。",
+      "example": "Write a clear prompt.",
+      "translation": "写一条清楚的提示词。",
+      "art": "prompt",
+      "color": "#75bfe4",
+      "status": "AI 英语 · 待复习",
+      "date": "12月30日"
+    }
   ]
 };

@@ -204,7 +204,7 @@ window.NOTEBOOK = {
     },
     {
       "word": "kite",
-      "cn": "放风筝、走A拉扯",
+      "cn": "风筝；放风筝、走A拉扯",
       "question": "放风筝、拉扯",
       "phonetic": "/kaɪt/",
       "split": "KITE",
@@ -212,7 +212,7 @@ window.NOTEBOOK = {
         "KI",
         "TE"
       ],
-      "tip": "K-I-T-E；注意 K 后面的 I。i 发 /aɪ/，末尾 e 不发音。边打边走，保持距离。",
+      "tip": "K-I-T-E；注意 K 后面的 I。i 发 /aɪ/，末尾 e 不发音。边打边走，保持距离。本义是风筝。",
       "example": "Kite the enemy.",
       "translation": "拉扯敌人，边走边打。",
       "art": "kite",
@@ -290,7 +290,7 @@ window.NOTEBOOK = {
         "PROM",
         "PT"
       ],
-      "tip": "P-R-O-M-P-T，注意 R 后面是 O。不把 pro 单独读成 /proʊ/。",
+      "tip": "P-R-O-M-P-T，注意 R 后面是 O。不把 pro 单独读成 /proʊ/。先合唇收 m，再轻接 p、t，不额外加元音。",
       "example": "Write a clear prompt.",
       "translation": "写一条清楚的提示词。",
       "art": "prompt",

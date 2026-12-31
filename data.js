@@ -1,5 +1,5 @@
 window.NOTEBOOK = {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "words": [
     {
       "word": "champion",
@@ -182,7 +182,7 @@ window.NOTEBOOK = {
       "translation": "获得一个护盾。",
       "art": "shield",
       "color": "#6fd2bc",
-      "status": "I/E 仍易混 · 重点复习",
+      "status": "词义答对 · I/E 顺序仍需复习",
       "date": "12月29日"
     },
     {
@@ -222,6 +222,11 @@ window.NOTEBOOK = {
     }
   ],
   "history": [
+    {
+      "date": "2026-12-31",
+      "title": "网络英语与旧词复习",
+      "detail": "新学 network（网络，NET + WORK）、net（网）和 server（服务器，SER + VER）。network 独立拼对，server 提示后拼对；练习短语 a network server（一台网络服务器）。区分 service（服务）与 server（服务器）、cloud（云）与 network（网络）。复习 prompt（提示词），提示后拼对；shield（护盾）词义答对，注意正确拼写 S-H-I-E-L-D，I 在 E 前。latency（延迟）先留待下次正式学习，不加入拼写小测。"
+    },
     {
       "date": "2026-12-30",
       "title": "联盟英语与 AI / 网络英语",
@@ -295,7 +300,7 @@ window.NOTEBOOK = {
       "translation": "写一条清楚的提示词。",
       "art": "prompt",
       "color": "#75bfe4",
-      "status": "AI 英语 · 待复习",
+      "status": "提示后拼对 · 待独立复习",
       "date": "12月30日"
     },
     {
@@ -315,6 +320,59 @@ window.NOTEBOOK = {
       "color": "#9cb8f2",
       "status": "AI 英语 · 待复习",
       "date": "12月30日"
+    },
+    {
+      "word": "net",
+      "cn": "网；网状物",
+      "question": "网、网状物",
+      "phonetic": "/net/",
+      "split": "NET",
+      "spelling": [
+        "NET"
+      ],
+      "tip": "N-E-T；net 本身表示网，像渔网或球网。network 可以拆成 NET + WORK。",
+      "example": "A fishing net.",
+      "translation": "一张渔网。",
+      "art": "net",
+      "color": "#74c9bb",
+      "status": "已学习 · 待复习",
+      "date": "12月31日"
+    },
+    {
+      "word": "network",
+      "cn": "网络",
+      "question": "网络",
+      "phonetic": "/ˈnet.wɝːk/",
+      "split": "NET · work",
+      "spelling": [
+        "NET",
+        "WORK"
+      ],
+      "tip": "N-E-T-W-O-R-K；拆成 NET + WORK。注意 t 轻轻带过，重音在 NET。Wi-Fi network 指无线网络。",
+      "example": "A Wi-Fi network.",
+      "translation": "一个无线网络。",
+      "art": "network",
+      "color": "#7db9ed",
+      "status": "独立拼对 · 待复习",
+      "date": "12月31日"
+    },
+    {
+      "word": "server",
+      "cn": "服务器",
+      "question": "服务器",
+      "phonetic": "/ˈsɝː.vɚ/",
+      "split": "SER · ver",
+      "spelling": [
+        "SER",
+        "VER"
+      ],
+      "tip": "S-E-R-V-E-R，分成 SER + VER；server 是服务器，service 是服务，别混淆。",
+      "example": "A network server.",
+      "translation": "一台网络服务器。",
+      "art": "server",
+      "color": "#a3b8f2",
+      "status": "提示后拼对 · 待复习",
+      "date": "12月31日"
     }
   ]
 };

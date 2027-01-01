@@ -1,5 +1,5 @@
 window.NOTEBOOK = {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "words": [
     {
       "word": "champion",
@@ -219,9 +219,32 @@ window.NOTEBOOK = {
       "color": "#80c1bd",
       "status": "联盟英语 · 待复习",
       "date": "12月30日"
+    },
+    {
+      "word": "chaos",
+      "cn": "混乱；杂乱无章",
+      "question": "混乱",
+      "phonetic": "/ˈkeɪ.ɑːs/",
+      "split": "KAY · ahs",
+      "spelling": [
+        "CHA",
+        "OS"
+      ],
+      "tip": "C-H-A-O-S；ch 在这个词里发 /k/，第一拍重读 /keɪ/，第二拍读 /ɑːs/。常用 cause chaos 或 create chaos（造成混乱），比 make chaos 自然。",
+      "example": "The crash caused chaos.",
+      "translation": "这次崩溃造成了混乱。",
+      "art": "chaos",
+      "color": "#e7b272",
+      "status": "已跟读、词义答对 · 待复习",
+      "date": "1月1日"
     }
   ],
   "history": [
+    {
+      "date": "2027-01-01",
+      "title": "新词：chaos",
+      "detail": "学习 chaos（混乱），跟读并独立说出词义。拼写 C-H-A-O-S；练习 cause chaos / create chaos（造成、制造混乱），比 make chaos 更自然。"
+    },
     {
       "date": "2026-12-31",
       "title": "网络英语与旧词复习",

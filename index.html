@@ -14,8 +14,11 @@
 <section id="quiz" class="hidden"><div class="panel quiz" id="quizBox"></div></section>
 <section id="review" class="hidden"><h2>每天的学习记录</h2><div class="panel" id="history"></div><h2>以前接触过的 AI 单词</h2><p class="meta">还没重新确认掌握情况，先留作后续复习。</p><div class="ai" id="ai"></div></section>
 <footer class="foot">学习原则：一次一个词，隔十几分钟再回想。网页上的小测进度保存在当前浏览器中。</footer>
-</main><script src="data.js?v=20270101-chaos1"></script><script>
+</main><script src="data.js?v=20270101-quota-latency1"></script><script>
 const data=window.NOTEBOOK;const patterns={
+quota:'<rect x="19" y="25" width="82" height="70" rx="13" fill="#424d66" stroke="#f9ddaa" stroke-width="3"/><path d="M29 44h62M29 64h62M29 84h62" stroke="#c4ac8d" stroke-width="4" stroke-linecap="round"/><path d="M29 64h43" stroke="#f2ca77" stroke-width="8" stroke-linecap="round"/><circle cx="72" cy="64" r="8" fill="#ffd98d"/>',
+latency:'<circle cx="60" cy="62" r="37" fill="#314e64" stroke="#abdcf1" stroke-width="4"/><path d="M60 36v26l17 10M48 16h24M60 16v9" stroke="#d4f5ff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M8 49h19M8 65h12M8 81h19" stroke="#83d3ed" stroke-width="4" stroke-linecap="round"/>',
+
 chaos:'<g stroke="#ffd8a5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"><path d="M16 28l35 12-12 22 30 18-10 30M99 20 75 40l24 19-27 10 26 30M19 91l29-13 14 18M18 10l10 18M79 12l-4 20"/><path d="M27 23l-11 5 4 10M93 12l6 8-9 6M88 100l10-1 2-10"/></g><circle cx="58" cy="59" r="13" fill="#e49067" stroke="#ffe7bf" stroke-width="3"/>',
 net:'<path d="M18 23h84v74H18zM18 42h84M18 60h84M18 79h84M39 23v74M60 23v74M81 23v74" fill="none" stroke="#a8efd7" stroke-width="3" stroke-linecap="round"/><path d="M13 18h94v84H13z" fill="none" stroke="#65c9bc" stroke-width="5" stroke-linejoin="round"/>',
 network:'<path d="M60 60 26 28M60 60l34-32M60 60 26 92M60 60l34 32M26 28h68M26 92h68" stroke="#93bcec" stroke-width="4" stroke-linecap="round"/><g fill="#2e658f" stroke="#c9eaff" stroke-width="3"><circle cx="60" cy="60" r="15"/><circle cx="26" cy="28" r="11"/><circle cx="94" cy="28" r="11"/><circle cx="26" cy="92" r="11"/><circle cx="94" cy="92" r="11"/></g>',

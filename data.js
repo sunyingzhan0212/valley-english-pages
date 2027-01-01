@@ -242,8 +242,8 @@ window.NOTEBOOK = {
   "history": [
     {
       "date": "2027-01-01",
-      "title": "新词：chaos",
-      "detail": "学习 chaos（混乱），跟读并独立说出词义。拼写 C-H-A-O-S；练习 cause chaos / create chaos（造成、制造混乱），比 make chaos 更自然。"
+      "title": "新词：chaos、quota、latency",
+      "detail": "chaos（混乱）：cause chaos / create chaos；quota（额度）：My quota ran out.；latency（延迟）：low latency（低延迟）。日常表达：Are you there? — I'm here. Anytime.（随时）。"
     },
     {
       "date": "2026-12-31",
@@ -396,6 +396,43 @@ window.NOTEBOOK = {
       "color": "#a3b8f2",
       "status": "提示后拼对 · 待复习",
       "date": "12月31日"
+    },
+    {
+      "word": "quota",
+      "cn": "额度；配额",
+      "question": "额度、配额",
+      "phonetic": "/ˈkwoʊ.t̬ə/",
+      "split": "KWO · tə",
+      "spelling": [
+        "QUO",
+        "TA"
+      ],
+      "tip": "Q-U-O-T-A；首音节重读，第二音节轻读。run out 表示用完，过去式 ran out。",
+      "example": "My quota ran out.",
+      "translation": "我的额度用完了。",
+      "art": "quota",
+      "color": "#e8ba75",
+      "status": "AI 英语 · 待复习",
+      "date": "1月1日"
+    },
+    {
+      "word": "latency",
+      "cn": "延迟",
+      "question": "网络延迟",
+      "phonetic": "/ˈleɪ.tən.si/",
+      "split": "LAY · tən · see",
+      "spelling": [
+        "LA",
+        "TEN",
+        "CY"
+      ],
+      "tip": "L-A-T-E-N-C-Y；首音节重读；low latency 表示低延迟。",
+      "example": "Low latency helps in games.",
+      "translation": "低延迟有利于游戏。",
+      "art": "latency",
+      "color": "#82cfe5",
+      "status": "网络英语 · 待复习",
+      "date": "1月1日"
     }
   ]
 };

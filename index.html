@@ -14,8 +14,13 @@
 <section id="quiz" class="hidden"><div class="panel quiz" id="quizBox"></div></section>
 <section id="review" class="hidden"><h2>每天的学习记录</h2><div class="panel" id="history"></div><h2>以前接触过的 AI 单词</h2><p class="meta">还没重新确认掌握情况，先留作后续复习。</p><div class="ai" id="ai"></div></section>
 <footer class="foot">学习原则：一次一个词，隔十几分钟再回想。网页上的小测进度保存在当前浏览器中。</footer>
-</main><script src="data.js?v=20270101-quota-latency1"></script><script>
+</main><script src="data.js?v=20270102-agent-tools1"></script><script>
 const data=window.NOTEBOOK;const patterns={
+model:'<rect x="26" y="26" width="68" height="68" rx="13" fill="#416183" stroke="#d6e7ff" stroke-width="4"/><path d="M38 60h44M60 38v44" stroke="#c9efff" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="60" r="11" fill="#93cfff"/>',
+agent:'<rect x="25" y="30" width="70" height="60" rx="19" fill="#376d66" stroke="#c4fae6" stroke-width="4"/><rect x="36" y="42" width="48" height="28" rx="10" fill="#1c3f44"/><circle cx="49" cy="56" r="5" fill="#e6fffc"/><circle cx="71" cy="56" r="5" fill="#e6fffc"/><path d="M60 30V18M13 50v25M107 50v25" stroke="#c4fae6" stroke-width="5" stroke-linecap="round"/><circle cx="60" cy="16" r="5" fill="#f9dfa0"/>',
+use:'<rect x="22" y="34" width="76" height="52" rx="12" fill="#735f47" stroke="#fbe6bd" stroke-width="4"/><path d="M40 59l12 12 27-28" fill="none" stroke="#ffdf8c" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>',
+tool:'<path d="M76 17a25 25 0 0 0-29 32L18 78a13 13 0 0 0 18 18l30-30a25 25 0 0 0 32-30L83 51 69 37Z" fill="#716da8" stroke="#e9e6ff" stroke-width="4" stroke-linejoin="round"/><circle cx="27" cy="87" r="5" fill="#c6bfff"/>',
+
 quota:'<rect x="19" y="25" width="82" height="70" rx="13" fill="#424d66" stroke="#f9ddaa" stroke-width="3"/><path d="M29 44h62M29 64h62M29 84h62" stroke="#c4ac8d" stroke-width="4" stroke-linecap="round"/><path d="M29 64h43" stroke="#f2ca77" stroke-width="8" stroke-linecap="round"/><circle cx="72" cy="64" r="8" fill="#ffd98d"/>',
 latency:'<circle cx="60" cy="62" r="37" fill="#314e64" stroke="#abdcf1" stroke-width="4"/><path d="M60 36v26l17 10M48 16h24M60 16v9" stroke="#d4f5ff" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M8 49h19M8 65h12M8 81h19" stroke="#83d3ed" stroke-width="4" stroke-linecap="round"/>',
 

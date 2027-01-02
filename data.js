@@ -1,5 +1,5 @@
 window.NOTEBOOK = {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "words": [
     {
       "word": "champion",
@@ -241,6 +241,11 @@ window.NOTEBOOK = {
   ],
   "history": [
     {
+      "date": "2027-01-02",
+      "title": "AI 英语：智能体、使用、工具",
+      "detail": "复习 model（模型），学习 agent（智能体）、use（使用）和 tool（工具）。句型：I use tools. / My agent uses tools. 不说 My agent is use tools；单数主语 my agent 后用 uses；a tool 一个工具，tools 多个工具。"
+    },
+    {
       "date": "2027-01-01",
       "title": "新词：chaos、quota、latency",
       "detail": "chaos（混乱）：cause chaos / create chaos；quota（额度）：My quota ran out.；latency（延迟）：low latency（低延迟）。日常表达：Are you there? — I'm here. Anytime.（随时）。"
@@ -305,6 +310,18 @@ window.NOTEBOOK = {
     [
       "reset",
       "重置"
+    ],
+    [
+      "agent",
+      "智能体"
+    ],
+    [
+      "use / uses",
+      "使用 / 第三人称单数"
+    ],
+    [
+      "tool / tools",
+      "工具 / 复数"
     ]
   ],
   "aiCards": [
@@ -433,6 +450,75 @@ window.NOTEBOOK = {
       "color": "#82cfe5",
       "status": "网络英语 · 待复习",
       "date": "1月1日"
+    },
+    {
+      "word": "model",
+      "cn": "模型（AI）",
+      "question": "模型",
+      "phonetic": "/ˈmɑː.dəl/",
+      "split": "MO · dəl",
+      "spelling": [
+        "MOD",
+        "EL"
+      ],
+      "tip": "M-O-D-E-L；开头重读，结尾轻读。AI model 就是 AI 模型。",
+      "example": "This is an AI model.",
+      "translation": "这是一个 AI 模型。",
+      "art": "model",
+      "color": "#8eb5eb",
+      "status": "学习词卡",
+      "date": "1月2日"
+    },
+    {
+      "word": "agent",
+      "cn": "智能体；代理",
+      "question": "AI 智能体",
+      "phonetic": "/ˈeɪ.dʒənt/",
+      "split": "AY · jənt",
+      "spelling": [
+        "AGENT"
+      ],
+      "tip": "A-G-E-N-T；智能体是能根据目标调用工具、完成任务的角色。",
+      "example": "My agent uses tools.",
+      "translation": "我的智能体会使用工具。",
+      "art": "agent",
+      "color": "#89cdb4",
+      "status": "学习词卡",
+      "date": "1月2日"
+    },
+    {
+      "word": "use",
+      "cn": "使用",
+      "question": "使用（动词原形）",
+      "phonetic": "/juːz/",
+      "split": "YOOZ",
+      "spelling": [
+        "USE"
+      ],
+      "tip": "U-S-E；I use tools. 主语是 I 时用 use；my agent 是单数，所以用 uses /ˈjuː.zɪz/。不加 is。",
+      "example": "My agent uses tools.",
+      "translation": "我的智能体会使用工具。",
+      "art": "use",
+      "color": "#e9b77c",
+      "status": "学习词卡",
+      "date": "1月2日"
+    },
+    {
+      "word": "tool",
+      "cn": "工具",
+      "question": "一个工具（单数单词）",
+      "phonetic": "/tuːl/",
+      "split": "TOOL",
+      "spelling": [
+        "TOOL"
+      ],
+      "tip": "T-O-O-L；一个工具 a tool，多个工具 tools /tuːlz/。",
+      "example": "I use tools.",
+      "translation": "我使用工具。",
+      "art": "tool",
+      "color": "#a8a5ed",
+      "status": "学习词卡",
+      "date": "1月2日"
     }
   ]
 };

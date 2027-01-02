@@ -243,7 +243,7 @@ window.NOTEBOOK = {
     {
       "date": "2027-01-02",
       "title": "AI 英语：智能体、使用、工具",
-      "detail": "复习 model（模型），学习 agent（智能体）、use（使用）和 tool（工具）。句型：I use tools. / My agent uses tools. 不说 My agent is use tools；单数主语 my agent 后用 uses；a tool 一个工具，tools 多个工具。"
+      "detail": "复习 model（模型），学习 agent（智能体）、use（使用）和 tool（工具）。句型：I use tools. / My agent uses tools. 不说 My agent is use tools；单数主语 my agent 后用 uses；a tool 一个工具，tools 多个工具。 技术英语：CLI（命令行界面）、LLM（大语言模型）、MCP（模型上下文协议）。三者分别是操作入口、模型类别和连接协议。"
     },
     {
       "date": "2027-01-01",
@@ -322,6 +322,18 @@ window.NOTEBOOK = {
     [
       "tool / tools",
       "工具 / 复数"
+    ],
+    [
+      "CLI",
+      "命令行界面（Command-Line Interface）"
+    ],
+    [
+      "LLM",
+      "大语言模型（Large Language Model）"
+    ],
+    [
+      "MCP",
+      "模型上下文协议（Model Context Protocol）"
     ]
   ],
   "aiCards": [
@@ -517,6 +529,63 @@ window.NOTEBOOK = {
       "translation": "我使用工具。",
       "art": "tool",
       "color": "#a8a5ed",
+      "status": "学习词卡",
+      "date": "1月2日"
+    },
+    {
+      "word": "CLI",
+      "cn": "命令行界面（Command-Line Interface）",
+      "question": "命令行界面（英文缩写）",
+      "phonetic": "/ˌsiː.elˈaɪ/",
+      "split": "C · L · I",
+      "spelling": [
+        "C",
+        "L",
+        "I"
+      ],
+      "tip": "三个字母依次读。通过终端输入文字命令来操作软件。",
+      "example": "Open the CLI.",
+      "translation": "打开命令行界面。",
+      "art": "cli",
+      "color": "#7fa9cc",
+      "status": "学习词卡",
+      "date": "1月2日"
+    },
+    {
+      "word": "LLM",
+      "cn": "大语言模型（Large Language Model）",
+      "question": "大语言模型（英文缩写）",
+      "phonetic": "/ˌel.elˈem/",
+      "split": "L · L · M",
+      "spelling": [
+        "L",
+        "L",
+        "M"
+      ],
+      "tip": "两个 L，一个 M。LLM 是语言模型本身，不是操作软件的入口。",
+      "example": "An LLM understands language.",
+      "translation": "大语言模型理解语言。",
+      "art": "llm",
+      "color": "#ad9de1",
+      "status": "学习词卡",
+      "date": "1月2日"
+    },
+    {
+      "word": "MCP",
+      "cn": "模型上下文协议（Model Context Protocol）",
+      "question": "模型上下文协议（英文缩写）",
+      "phonetic": "/ˌem.siːˈpiː/",
+      "split": "M · C · P",
+      "spelling": [
+        "M",
+        "C",
+        "P"
+      ],
+      "tip": "三个字母依次读。MCP 是让 AI 应用连接工具、数据和服务的协议。",
+      "example": "MCP connects agents to tools.",
+      "translation": "MCP 将智能体连接到工具。",
+      "art": "mcp",
+      "color": "#83c7b6",
       "status": "学习词卡",
       "date": "1月2日"
     }
